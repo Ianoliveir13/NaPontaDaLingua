@@ -1,0 +1,101 @@
+id;pergunta;resp1;resp2;resp3;resp4;indice_resposta;dificuldade
+1;Qual a capital do Brasil?;Rio de Janeiro;Brasília;São Paulo;Salvador;1;FACIL
+2;Quanto é 2 + 2?;3;4;5;6;1;FACIL
+3;Qual cor resulta da mistura de azul e amarelo?;Verde;Roxo;Laranja;Marrom;0;FACIL
+4;Quantos dias tem uma semana?;5;6;7;8;2;FACIL
+5;Qual é o maior planeta do sistema solar?;Terra;Marte;Júpiter;Saturno;2;FACIL
+6;Qual animal é conhecido como o rei da selva?;Tigre;Leão;Elefante;Urso;1;FACIL
+7;Quanto é 10 x 1?;1;10;0;11;1;FACIL
+8;Qual é o oposto de quente?;Morno;Frio;Gelado;Seco;1;FACIL
+9;Qual é a primeira letra do alfabeto?;B;C;A;D;2;FACIL
+10;Quantos meses tem um ano?;10;11;12;13;2;FACIL
+11;Qual o resultado de 5 x 6?;11;30;56;25;1;FACIL
+12;Qual desses é um animal aquático?;Cachorro;Gato;Golfinho;Cavalo;2;FACIL
+13;Qual planeta é conhecido como planeta vermelho?;Vênus;Marte;Júpiter;Mercúrio;1;FACIL
+14;Quantas horas tem um dia?;12;18;24;36;2;FACIL
+15;Qual é o plural de “mão”?;Mãos;Mões;Mães;Manos;0;FACIL
+16;Qual desses é um meio de transporte?;Mesa;Carro;Cadeira;Livro;1;FACIL
+17;Qual número vem depois do 9?;8;9;10;11;2;FACIL
+18;Qual desses é um país?;Paris;Brasil;Amazonas;Lisboa;1;FACIL
+19;Qual forma geométrica tem 3 lados?;Quadrado;Círculo;Triângulo;Retângulo;2;FACIL
+20;Qual desses é um alimento?;Pedra;Água;Madeira;Plástico;1;FACIL
+21;Quanto é 7 x 8?;54;56;64;58;1;MEDIA
+22;Qual linguagem é usada para desenvolvimento Android nativo?;Python;Java;PHP;Ruby;1;MEDIA
+23;Quem pintou a Mona Lisa?;Van Gogh;Picasso;Leonardo da Vinci;Michelangelo;2;MEDIA
+24;Qual é o menor número primo?;0;1;2;3;2;MEDIA
+25;Qual continente fica o Egito?;Europa;Ásia;África;América;2;MEDIA
+26;Quantos bits tem um byte?;4;8;16;32;1;MEDIA
+27;Qual gás é essencial para a respiração humana?;Hidrogênio;Oxigênio;Nitrogênio;Gás carbônico;1;MEDIA
+28;Quem escreveu Dom Casmurro?;Machado de Assis;José de Alencar;Clarice Lispector;Drummond;0;MEDIA
+29;Qual é a raiz quadrada de 81?;7;8;9;10;2;MEDIA
+30;Qual órgão bombeia o sangue no corpo humano?;Pulmão;Fígado;Coração;Rim;2;MEDIA
+31;Qual planeta tem anéis?;Terra;Marte;Saturno;Vênus;2;MEDIA
+32;Qual é a capital da Argentina?;Lima;Montevidéu;Buenos Aires;Santiago;2;MEDIA
+33;Qual linguagem é fortemente tipada?;JavaScript;Python;Java;PHP;2;MEDIA
+34;Quem descobriu o Brasil?;Pedro Álvares Cabral;Colombo;Dom Pedro I;Vasco da Gama;0;MEDIA
+35;Qual é o resultado de 100 / 4?;20;25;40;50;1;MEDIA
+36;Qual destes é um banco de dados relacional?;MongoDB;Redis;PostgreSQL;Neo4j;2;MEDIA
+37;Qual é o símbolo químico da água?;O2;CO2;H2O;HO;2;MEDIA
+38;Qual destes é um sistema operacional?;Chrome;Linux;Google;Java;1;MEDIA
+39;Quantos lados tem um hexágono?;5;6;7;8;1;MEDIA
+40;Qual dessas é uma linguagem compilada?;Python;JavaScript;C;PHP;2;MEDIA
+41;O que significa MVC?;Model View Controller;Main View Code;Module View Class;Model Variable Control;0;DIFICIL
+42;Qual estrutura segue FIFO?;Pilha;Fila;Árvore;Grafo;1;DIFICIL
+43;Qual a complexidade do binary search?;O(n);O(log n);O(n²);O(1);1;DIFICIL
+44;Qual comando SQL remove registros?;SELECT;UPDATE;DELETE;INSERT;2;DIFICIL
+45;Qual linguagem é usada no backend com Spring?;Python;Java;Go;C#;1;DIFICIL
+46;O que é uma chave primária?;Campo duplicado;Identificador único;Foreign key;Index;1;DIFICIL
+47;Qual protocolo usa porta 443?;HTTP;FTP;HTTPS;SSH;2;DIFICIL
+48;Qual estrutura NÃO é linear?;Fila;Pilha;Lista;Árvore;3;DIFICIL
+49;Qual padrão usa injeção de dependência?;Singleton;Factory;MVC;Observer;2;DIFICIL
+50;Qual comando cria uma tabela SQL?;INSERT;ALTER;CREATE;DROP;2;DIFICIL
+51;Qual anotação Spring define um controller?;@Service;@Component;@Controller;@Bean;2;DIFICIL
+52;Qual algoritmo ordena em O(n log n)?;Bubble Sort;Selection Sort;Merge Sort;Insertion Sort;2;DIFICIL
+53;O que significa REST?;Remote Execution System Transfer;Representational State Transfer;Resource State Tool;Random Execution Style;1;DIFICIL
+54;Qual dessas é uma linguagem funcional?;Java;C;Haskell;Go;2;DIFICIL
+55;Qual comando Git envia commits para o remoto?;git pull;git push;git commit;git clone;1;DIFICIL
+56;O que é normalização em banco de dados?;Criar índices;Evitar redundância;Excluir tabelas;Aumentar desempenho;1;DIFICIL
+57;Qual desses é um container?;VMware;Docker;Ubuntu;AWS;1;DIFICIL
+58;O que é uma foreign key?;Chave única;Chave primária;Referência externa;Índice;2;DIFICIL
+59;Qual estrutura usa LIFO?;Fila;Lista;Pilha;Árvore;2;DIFICIL
+60;O que é polimorfismo?;Herança única;Várias formas;Encapsulamento;Abstração;1;DIFICIL
+61;Qual comando Git cria uma branch?;git init;git branch;git checkout;git merge;1;DIFICIL
+62;O que é ACID em bancos de dados?;Algoritmo;Protocolo;Propriedades;Linguagem;2;DIFICIL
+63;Qual linguagem roda na JVM?;Python;Java;C++;Rust;1;DIFICIL
+64;Qual método HTTP atualiza recurso?;GET;POST;PUT;DELETE;2;DIFICIL
+65;O que é um DTO?;Objeto de domínio;Objeto de transferência;Banco de dados;Serviço;1;DIFICIL
+66;Qual dessas é NoSQL?;PostgreSQL;MySQL;MongoDB;Oracle;2;DIFICIL
+67;Qual padrão desacopla criação de objetos?;Observer;Factory;MVC;Adapter;1;DIFICIL
+68;O que é um índice em banco?;Tabela extra;Estrutura de busca;Trigger;View;1;DIFICIL
+69;Qual dessas é uma linguagem de baixo nível?;Python;Java;Assembly;PHP;2;DIFICIL
+70;O que é concorrência?;Execução sequencial;Execução paralela;Execução única;Execução lenta;1;DIFICIL
+71;Qual estrutura armazena pares chave-valor?;Lista;Fila;Map;Pilha;2;DIFICIL
+72;O que é garbage collector?;Erro de memória;Gerenciador de memória;Banco de dados;Thread;1;DIFICIL
+73;Qual dessas é uma API Java?;Swing;Linux;Docker;Git;0;DIFICIL
+74;O que é um microserviço?;Monolito;Serviço pequeno e isolado;Banco;Framework;1;DIFICIL
+75;Qual dessas é uma linguagem tipada estaticamente?;Python;JavaScript;Java;Ruby;2;DIFICIL
+76;O que é um commit?;Push remoto;Snapshot do código;Branch;Merge;1;DIFICIL
+77;Qual estrutura representa hierarquia?;Lista;Fila;Árvore;Pilha;2;DIFICIL
+78;O que é um endpoint?;Banco;Rota de API;Classe;Servidor;1;DIFICIL
+79;Qual dessas é uma arquitetura backend?;MVC;HTML;CSS;Figma;0;DIFICIL
+80;Qual dessas é uma ferramenta CI/CD?;Docker;GitHub Actions;Linux;Postman;1;DIFICIL
+81;O que é um ORM?;Banco;Framework;Mapeamento objeto-relacional;API;2;DIFICIL
+82;Qual anotação Spring injeta dependência?;@Autowired;@Override;@Entity;@Request;0;DIFICIL
+83;O que é escalabilidade?;Código limpo;Crescer sob demanda;Debug;Refatorar;1;DIFICIL
+84;Qual dessas é uma linguagem backend?;HTML;CSS;Java;Figma;2;DIFICIL
+85;O que é uma thread?;Processo;Linha de execução;Classe;Função;1;DIFICIL
+86;Qual dessas é uma ferramenta de versionamento?;Docker;Git;Maven;Gradle;1;DIFICIL
+87;O que é uma view no MVC?;Regra de negócio;Interface;Controller;Banco;1;DIFICIL
+88;Qual dessas é uma linguagem compilada?;Python;Java;JavaScript;PHP;1;DIFICIL
+89;O que é uma API?;Interface de programação;Banco;Servidor;Framework;0;DIFICIL
+90;Qual dessas é uma linguagem funcional?;Java;C++;Haskell;C;2;DIFICIL
+91;O que é um deadlock?;Erro lógico;Trava entre threads;Loop infinito;Bug visual;1;DIFICIL
+92;Qual dessas é uma estrutura imutável?;ArrayList;HashMap;String;Set;2;DIFICIL
+93;Qual dessas é uma linguagem de sistemas?;Python;Rust;PHP;Ruby;1;DIFICIL
+94;O que é latência?;Velocidade de CPU;Tempo de resposta;Uso de memória;Throughput;1;DIFICIL
+95;Qual dessas é uma ferramenta de build Java?;JUnit;Maven;Hibernate;Spring;1;DIFICIL
+96;O que é um middleware?;Banco;Camada intermediária;API;Controller;1;DIFICIL
+97;Qual dessas é uma linguagem concorrente por design?;Python;Java;Go;PHP;2;DIFICIL
+98;O que é throughput?;Tempo de resposta;Volume processado;Latência;Delay;1;DIFICIL
+99;Qual dessas é uma arquitetura distribuída?;Monolito;Microserviços;MVC;DAO;1;DIFICIL
+100;O que é um load balancer?;Servidor único;Distribuidor de carga;Banco;Firewall;1;DIFICIL
