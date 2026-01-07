@@ -9,19 +9,16 @@ public class View extends JFrame {
     private CardLayout cardLayout;
     private JPanel painelPrincipal;
 
-    // --- Configuração das Imagens ---
     private static final String CAMINHO_FUNDO_MENU = "fundo.png";
     private static final String CAMINHO_FUNDO_JOGO = "fundo_jogo.png";
     private static final String CAMINHO_FUNDO_FIM = "fundo_fim.png"; // Usa o mesmo do menu para o final
 
-    // --- Componentes ---
     private JButton btnJogar;
     private JLabel labelPergunta;
     private JButton[] botoesResposta;
     private JLabel labelPontuacao;
     private JLabel labelDificuldade;
 
-    // --- Componentes do Fim de Jogo ---
     private JLabel labelResultadoTitulo;
     private JLabel labelResultadoPontos;
     private JButton btnTentarNovamente;
@@ -29,14 +26,13 @@ public class View extends JFrame {
 
     public View() {
         super("Na Ponta da Língua");
-        setSize(1280, 720); // Tamanho da janela aumentado
+        setSize(1280, 720); // Tamanho da TELA
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
 
         cardLayout = new CardLayout();
         painelPrincipal = new JPanel(cardLayout);
 
-        // Adiciona as telas
         painelPrincipal.add(criarTelaMenu(), "MENU");
         painelPrincipal.add(criarTelaJogo(), "JOGO");
         painelPrincipal.add(criarTelaFim(), "FIM");
@@ -44,19 +40,14 @@ public class View extends JFrame {
         add(painelPrincipal);
     }
 
-    // ==========================================
-    // 1. TELA DE MENU
-    // ==========================================
+
     private JPanel criarTelaMenu() {
-        // Layout BorderLayout para posicionar o botão no rodapé
         JPanel menu = new PainelComFundo(CAMINHO_FUNDO_MENU, new BorderLayout());
 
-        // Painel para o botão ficar no canto inferior esquerdo
         JPanel painelBotao = new JPanel(new FlowLayout(FlowLayout.LEFT, 50, 50));
         painelBotao.setOpaque(false); // Transparente
 
         btnJogar = new JButton("JOGAR");
-        // Estilização do botão
         btnJogar.setFont(new Font("Segoe UI", Font.BOLD, 18));
         btnJogar.setBackground(new Color(46, 204, 113)); // Verde Emerald
         btnJogar.setForeground(Color.WHITE);
@@ -73,21 +64,17 @@ public class View extends JFrame {
         return menu;
     }
 
-    // ==========================================
-    // 2. TELA DO JOGO (QUIZ)
-    // ==========================================
     private JPanel criarTelaJogo() {
         JPanel jogo = new PainelComFundo(CAMINHO_FUNDO_JOGO, new BorderLayout(10, 10));
 
-        // --- Topo: Pontuação ---
-        JPanel painelInfo = new JPanel(new FlowLayout(FlowLayout.CENTER, 20, 10));
+        JPanel painelInfo = new JPanel(new FlowLayout(FlowLayout.CENTER, 20, 0));
         painelInfo.setOpaque(false); // Transparente
 
         labelPontuacao = new JLabel("Pontuação: 0");
         labelDificuldade = new JLabel("Dificuldade: -");
 
         Font fontInfo = new Font("Arial", Font.BOLD, 25);
-        Color corTexto = Color.BLACK; // Texto preto (ajuste para Branco se o fundo for escuro)
+        Color corTexto = Color.BLACK; // Texto preto
 
         labelPontuacao.setFont(fontInfo);
         labelPontuacao.setForeground(corTexto);
@@ -98,20 +85,16 @@ public class View extends JFrame {
         painelInfo.add(labelDificuldade);
         jogo.add(painelInfo, BorderLayout.NORTH);
 
-        // --- Centro: Pergunta ---
         labelPergunta = new JLabel("Carregando...", SwingConstants.CENTER);
         labelPergunta.setFont(new Font("Arial", Font.BOLD, 28));
         labelPergunta.setForeground(Color.BLACK);
 
-        // MARGENS: Topo=220, Esq=300, Baixo=150, Dir=300 (Seus ajustes)
         labelPergunta.setBorder(BorderFactory.createEmptyBorder(220, 300, 150, 300));
 
-        // Ajuste dinâmico do tamanho da fonte
         labelPergunta.addComponentListener(new ComponentAdapter() {
             @Override
             public void componentResized(ComponentEvent e) {
                 int larguraJanela = labelPergunta.getWidth();
-                // Cálculo simples para ajustar fonte baseado na largura
                 int novoTamanho = larguraJanela / 35;
 
                 if (novoTamanho < 18) novoTamanho = 18;
@@ -122,7 +105,6 @@ public class View extends JFrame {
         });
         jogo.add(labelPergunta, BorderLayout.CENTER);
 
-        // --- Baixo: Botões de Resposta ---
         JPanel painelBotoes = new JPanel(new GridLayout(2, 2, 15, 15));
         painelBotoes.setOpaque(false);
         painelBotoes.setBorder(BorderFactory.createEmptyBorder(20, 20, 30, 20));
@@ -141,9 +123,6 @@ public class View extends JFrame {
         return jogo;
     }
 
-    // ==========================================
-    // 3. TELA DE FIM DE JOGO
-    // ==========================================
     private JPanel criarTelaFim() {
         JPanel fim = new PainelComFundo(CAMINHO_FUNDO_FIM, new GridBagLayout());
 
@@ -194,9 +173,6 @@ public class View extends JFrame {
         btn.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
     }
 
-    // ==========================================
-    // MÉTODOS DE CONTROLE E NAVEGAÇÃO
-    // ==========================================
     public void mostrarMenu() {
         cardLayout.show(painelPrincipal, "MENU");
         setVisible(true);
@@ -231,7 +207,6 @@ public class View extends JFrame {
     }
 
     public void setFimDeJogoListeners(ActionListener tentarNovamente, ActionListener sair) {
-        // Remove listeners antigos
         for (var al : btnTentarNovamente.getActionListeners()) btnTentarNovamente.removeActionListener(al);
         for (var al : btnSair.getActionListeners()) btnSair.removeActionListener(al);
 
@@ -255,9 +230,7 @@ public class View extends JFrame {
         labelPontuacao.setText("Pontuação: " + pontos);
     }
 
-    // ==========================================
-    // CLASSE PARA O FUNDO COM IMAGEM
-    // ==========================================
+
     private class PainelComFundo extends JPanel {
         private Image imagemFundo;
 

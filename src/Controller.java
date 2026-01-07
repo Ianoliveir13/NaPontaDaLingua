@@ -54,7 +54,7 @@ public class Controller {
             jogo.responder(indiceEscolhido);
             view.atualizarPontuacao(jogo.getPontuacao());
 
-            // Verifica se o jogo acabou com as novas regras
+            // Ver se o jogo acabou
             if (jogo.acabou()) {
                 boolean venceu = jogo.venceu();
                 // Chama a nova tela de fim em vez do JOptionPane
