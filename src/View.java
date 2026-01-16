@@ -42,32 +42,37 @@ public class View extends JFrame {
 
 
     private JPanel criarTelaMenu() {
-        JPanel menu = new PainelComFundo(CAMINHO_FUNDO_MENU, new BorderLayout());
+        // Implementação da CLASSE ABSTRATA através de uma classe anônima
 
-        JPanel painelBotao = new JPanel(new FlowLayout(FlowLayout.LEFT, 50, 50));
-        painelBotao.setOpaque(false); // Transparente
+        return new PainelBase(CAMINHO_FUNDO_MENU, new BorderLayout()) {
 
-        btnJogar = new JButton("JOGAR");
-        btnJogar.setFont(new Font("Segoe UI", Font.BOLD, 18));
-        btnJogar.setBackground(new Color(46, 204, 113)); // Verde Emerald
-        btnJogar.setForeground(Color.WHITE);
-        btnJogar.setFocusPainted(false);
-        btnJogar.setBorder(BorderFactory.createCompoundBorder(
-                BorderFactory.createLineBorder(Color.WHITE, 2),
-                BorderFactory.createEmptyBorder(10, 30, 10, 30)
-        ));
-        btnJogar.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
+            @Override
+            protected void montarTela() {
+                JPanel painelBotao = new JPanel(new FlowLayout(FlowLayout.LEFT, 50, 50));
+                painelBotao.setOpaque(false); // Transparente
 
-        painelBotao.add(btnJogar);
-        menu.add(painelBotao, BorderLayout.SOUTH);
+                btnJogar = new JButton("JOGAR");
+                btnJogar.setFont(new Font("Segoe UI", Font.BOLD, 18));
+                btnJogar.setBackground(new Color(46, 204, 113)); // Verde Emerald
+                btnJogar.setForeground(Color.WHITE);
+                btnJogar.setFocusPainted(false);
+                btnJogar.setBorder(BorderFactory.createCompoundBorder(
+                        BorderFactory.createLineBorder(Color.WHITE, 2),
+                        BorderFactory.createEmptyBorder(10, 30, 10, 30)
+                ));
+                btnJogar.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
 
-        return menu;
+                painelBotao.add(btnJogar);
+                // 'add' aqui refere-se ao próprio painel (this)
+                add(painelBotao, BorderLayout.SOUTH);
+            }
+        };
     }
 
     private JPanel criarTelaJogo() {
         JPanel jogo = new PainelComFundo(CAMINHO_FUNDO_JOGO, new BorderLayout(10, 10));
 
-        JPanel painelInfo = new JPanel(new FlowLayout(FlowLayout.CENTER, 20, 0));
+        JPanel painelInfo = new JPanel(new FlowLayout(FlowLayout.CENTER, 20, 0  ));
         painelInfo.setOpaque(false); // Transparente
 
         labelPontuacao = new JLabel("Pontuação: 0");
@@ -225,13 +230,11 @@ public class View extends JFrame {
             }
         }
     }
-
+    public void atualizarPontuacao() { atualizarPontuacao(0);}
     public void atualizarPontuacao(int pontos) {
         labelPontuacao.setText("Pontuação: " + pontos);
     }
-
-
-    private class PainelComFundo extends JPanel {
+    private static class PainelComFundo extends JPanel {
         private Image imagemFundo;
 
         public PainelComFundo(String caminhoImagem, LayoutManager layout) {

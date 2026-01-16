@@ -5,8 +5,8 @@ import java.util.List;
 import javax.swing.JOptionPane;
 
 public class Controller {
-    private View view;
-    private Repository repo;
+    private final View view;
+    private final Repository repo;
     private Jogo jogo;
 
     public Controller(View view, Repository repo) {
@@ -19,10 +19,10 @@ public class Controller {
         this.view.setJogarListener(e -> iniciarNovoJogo());
         this.view.setRespostaListener(e -> processarResposta(e.getActionCommand()));
 
-        // --- CONFIGURA OS NOVOS BOTÕES DE FIM DE JOGO ---
+        // Botão de reiniciar
         this.view.setFimDeJogoListeners(
-                e -> iniciarNovoJogo(), // Botão Tente Novamente: reinicia o jogo
-                e -> System.exit(0)     // Botão Sair: fecha o programa
+                e -> iniciarNovoJogo(), // Botão Tente Novamente
+                e -> System.exit(0)     // Botão fecha o programa
         );
 
         this.view.mostrarMenu();
@@ -38,7 +38,7 @@ public class Controller {
             Pergunta[] arrayPerguntas = listaPerguntas.toArray(new Pergunta[0]);
             this.jogo = new Jogo(1, arrayPerguntas);
 
-            view.atualizarPontuacao(0);
+            view.atualizarPontuacao();
             view.mostrarJogo();
             atualizarView(); // Mostra a primeira pergunta
         } catch (Exception e) {
