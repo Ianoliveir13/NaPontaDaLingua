@@ -11,7 +11,7 @@ public class View extends JFrame {
 
     private static final String CAMINHO_FUNDO_MENU = "fundo.png";
     private static final String CAMINHO_FUNDO_JOGO = "fundo_jogo.png";
-    private static final String CAMINHO_FUNDO_FIM = "fundo_fim.png"; // Usa o mesmo do menu para o final
+    private static final String CAMINHO_FUNDO_FIM = "fundo_fim.png";
 
     private JButton btnJogar;
     private JLabel labelPergunta;
@@ -42,7 +42,6 @@ public class View extends JFrame {
 
 
     private JPanel criarTelaMenu() {
-        // Implementação da CLASSE ABSTRATA através de uma classe anônima
 
         return new PainelBase(CAMINHO_FUNDO_MENU, new BorderLayout()) {
 
@@ -63,7 +62,6 @@ public class View extends JFrame {
                 btnJogar.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
 
                 painelBotao.add(btnJogar);
-                // 'add' aqui refere-se ao próprio painel (this)
                 add(painelBotao, BorderLayout.SOUTH);
             }
         };
@@ -73,13 +71,13 @@ public class View extends JFrame {
         JPanel jogo = new PainelComFundo(CAMINHO_FUNDO_JOGO, new BorderLayout(10, 10));
 
         JPanel painelInfo = new JPanel(new FlowLayout(FlowLayout.CENTER, 20, 0  ));
-        painelInfo.setOpaque(false); // Transparente
+        painelInfo.setOpaque(false);
 
         labelPontuacao = new JLabel("Pontuação: 0");
         labelDificuldade = new JLabel("Dificuldade: -");
 
         Font fontInfo = new Font("Arial", Font.BOLD, 25);
-        Color corTexto = Color.BLACK; // Texto preto
+        Color corTexto = Color.BLACK; //botão
 
         labelPontuacao.setFont(fontInfo);
         labelPontuacao.setForeground(corTexto);

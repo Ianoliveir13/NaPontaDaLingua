@@ -1,14 +1,12 @@
 import javax.swing.*;
 import java.awt.*;
 
-// 1. A palavra-chave 'abstract' define que esta classe é um modelo
 public abstract class PainelBase extends JPanel {
     private Image imagemFundo;
 
     public PainelBase(String caminhoImagem, LayoutManager layout) {
         super(layout);
         carregarImagem(caminhoImagem);
-        // 2. Chamamos o método abstrato aqui. Quem herdar vai decidir o que ele faz.
         montarTela();
     }
 
@@ -32,7 +30,5 @@ public abstract class PainelBase extends JPanel {
         }
     }
 
-    // 3. Método Abstrato: NÃO tem corpo (código).
-    // Obriga as classes filhas a implementarem sua própria versão.
     protected abstract void montarTela();
 }

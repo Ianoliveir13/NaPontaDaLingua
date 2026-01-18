@@ -15,10 +15,11 @@ public class Repository {
 
     public List<Pergunta> buscarPerguntass() {
         List<Pergunta> perguntas = new ArrayList<>();
-
+        //Abertura do arquivo
         try (BufferedReader br = new BufferedReader(new FileReader(this.caminhoArquivo))) {
 
             String linha;
+            // Leitura linha por linha até o acaber
             boolean primeiraLinha = true;
 
             while ((linha = br.readLine()) != null) {
