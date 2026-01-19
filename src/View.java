@@ -6,8 +6,8 @@ import java.awt.event.ComponentAdapter;
 import java.awt.event.ComponentEvent;
 
 public class View extends JFrame {
-    private CardLayout cardLayout;
-    private JPanel painelPrincipal;
+    private final CardLayout cardLayout;
+    private final JPanel painelPrincipal;
 
     private static final String CAMINHO_FUNDO_MENU = "fundo.png";
     private static final String CAMINHO_FUNDO_JOGO = "fundo_jogo.png";

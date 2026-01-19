@@ -1,14 +1,12 @@
 package Models;
 
 public class Jogo {
-    private int id;
-    private Pergunta[] perguntas;
+    private final Pergunta[] perguntas;
     private int perguntaAtual;
     private int pontuacao;
     private int erros;
 
     public Jogo(int id, Pergunta[] perguntas) {
-        this.id = id;
         this.perguntas = perguntas;
         this.perguntaAtual = 0;
         this.pontuacao = 0;

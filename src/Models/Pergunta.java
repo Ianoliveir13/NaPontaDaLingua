@@ -3,11 +3,11 @@ package Models;
 import java.util.UUID;
 
 public class Pergunta {
-    private int id;
-    private String pergunta;
-    private String[] respostas;
-    private int indice_certo;
-    private Dificuldade dificuldade;
+    private final int id;
+    private final String pergunta;
+    private final String[] respostas;
+    private final int indice_certo;
+    private final Dificuldade dificuldade;
 
     public Pergunta(int id, String pergunta, String[] respostas, int indice_certo, Dificuldade dificuldade) {
         this.id = id;
